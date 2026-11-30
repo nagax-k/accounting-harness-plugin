@@ -1,11 +1,13 @@
-# Accounting Harness — plugin
+# Accounting Harness
 
-**Open-source accounting skills for AI agents, built only on official MCP servers.**
+**The open-source accounting harness for Claude. Built for accounting firms.**
 
-Accounting Harness turns an AI agent into a careful staff accountant for an accounting firm:
-month-end close, bank-feed categorization, reconciliations, accounting schedules, AR/AP review and
-flux analysis — on the client's real books, through the vendors' own MCP servers, with a person
-approving every entry that matters.
+This Claude plugin turns Claude into a careful staff accountant for your firm: month-end close,
+bank-feed categorization, reconciliations, accounting schedules, payouts, card coding, payroll
+journals, AR/AP review and flux analysis. It works on each client's real books through the vendors'
+own MCP servers, and a person approves every entry that matters.
+
+Portal and docs: https://accounting-harness-pjfd.onrender.com
 
 - **The books** stay in the ledger. QuickBooks Online is reached through the official
   **Intuit QuickBooks Labs MCP**; Square through the official **Square MCP**.

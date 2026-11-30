@@ -1,0 +1,20 @@
+{
+  "name": "accounting-harness",
+  "owner": {
+    "name": "Accounting Harness"
+  },
+  "metadata": {
+    "description": "Open-source accounting skills for AI agents, built on official accounting MCP servers (Intuit QuickBooks Labs, Square).",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "accounting-harness",
+      "source": "./plugins/accounting-harness",
+      "description": "Month-end close, bank feed categorization, reconciliation, accounting schedules, AR/AP review and flux analysis for QuickBooks Online via the official Intuit QuickBooks Labs MCP, with firm tasks, skills and an AI brain from the Accounting Harness portal.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "keywords": ["accounting", "quickbooks", "bookkeeping", "month-end-close", "reconciliation", "square", "mcp"]
+    }
+  ]
+}

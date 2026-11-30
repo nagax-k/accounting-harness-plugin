@@ -4,16 +4,40 @@
       "type": "http",
       "url": "https://mcp-nttf.quickbooks.intuit.com/mcp"
     },
-    "square": {
-      "type": "http",
-      "url": "https://mcp.squareup.com/mcp"
-    },
     "accounting-harness": {
       "type": "http",
       "url": "${ACCOUNTING_HARNESS_URL:-https://accounting-harness-pjfd.onrender.com}/api/mcp",
       "headers": {
         "Authorization": "Bearer ${ACCOUNTING_HARNESS_API_KEY}"
       }
+    },
+    "square": {
+      "type": "http",
+      "url": "https://mcp.squareup.com/mcp"
+    },
+    "stripe": {
+      "type": "http",
+      "url": "https://mcp.stripe.com"
+    },
+    "paypal": {
+      "type": "http",
+      "url": "https://mcp.paypal.com/http"
+    },
+    "ramp": {
+      "type": "http",
+      "url": "https://mcp.ramp.com/mcp"
+    },
+    "brex": {
+      "type": "http",
+      "url": "https://api.brex.com/mcp"
+    },
+    "mercury": {
+      "type": "http",
+      "url": "https://mcp.mercury.com/mcp"
+    },
+    "gusto": {
+      "type": "http",
+      "url": "https://mcp.api.gusto.com"
     }
   }
 }

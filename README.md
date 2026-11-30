@@ -36,8 +36,19 @@ No QuickBooks or Square credentials are stored by this plugin.
 | Server | URL | Auth |
 |---|---|---|
 | `quickbooks-labs` — official Intuit QuickBooks Labs MCP | `https://mcp-nttf.quickbooks.intuit.com/mcp` | Intuit OAuth |
-| `square` — official Square MCP | `https://mcp.squareup.com/mcp` | Square OAuth |
 | `accounting-harness` — firm portal | `$ACCOUNTING_HARNESS_URL/api/mcp` | Bearer API key |
+| `square` — official Square MCP | `https://mcp.squareup.com/mcp` | Square OAuth |
+| `stripe` — official Stripe MCP | `https://mcp.stripe.com` | Stripe OAuth |
+| `paypal` — official PayPal MCP | `https://mcp.paypal.com/http` | PayPal login |
+| `ramp` — official Ramp MCP | `https://mcp.ramp.com/mcp` | Ramp OAuth |
+| `brex` — official Brex MCP | `https://api.brex.com/mcp` | Brex OAuth |
+| `mercury` — official Mercury MCP | `https://mcp.mercury.com/mcp` | Mercury OAuth |
+| `gusto` — official Gusto MCP | `https://mcp.api.gusto.com` | Gusto OAuth (admin) |
+
+Each vendor server signs in with OAuth the first time you use it: run `/mcp` in Claude Code and pick the
+server. Servers you don't use can be disabled from the same `/mcp` menu; nothing connects until you sign in.
+Only official, vendor-hosted servers ship here. Xero, NetSuite and Plaid need per-account setup: see
+[docs/optional-connectors.md](docs/optional-connectors.md).
 
 ### Skills
 
@@ -51,26 +62,39 @@ No QuickBooks or Square credentials are stored by this plugin.
 | `accounting-schedules` | Prepaids, accruals, deferred revenue, fixed-asset depreciation; tie-outs and proposed JEs |
 | `ar-ap-review` | Aging, tie-out to the balance sheet, > 30-day flags, unapplied credits, duplicates |
 | `flux-analysis` | Variance > 15% **and** > $250 vs prior period/year, explained from transactions |
-| `square-sales-to-quickbooks` | Square daily summaries through a clearing account; payouts matched to deposits |
+| `payment-processor-to-quickbooks` | Square, Stripe, PayPal: gross activity through a clearing account, payouts matched to deposits |
+| `square-sales-to-quickbooks` | Square specifics (tips, gift cards, locations) on top of the processor method |
+| `spend-cards-to-quickbooks` | Ramp, Brex, Mercury: code card rows from the spend tool's GL coding and receipts; card reconciliation |
+| `payroll-journal` | Gusto or QuickBooks Payroll: payroll journal, liabilities tied to cash, month-end payroll accrual |
 | `bill-ap` | Limited: QuickBooks-side checks of BILL sync; BILL actions handed to a person |
 | `ai-brain` | Reading and writing the firm's durable accounting memory |
 
 ### Commands
 
 `/close [YYYY-MM]` · `/link-company [name]` · `/categorize [account] [dates]` ·
-`/reconcile <account> <end date> <balance>` · `/schedules [list|create|rollforward]`
+`/reconcile <account> <end date> <balance>` · `/schedules [list|create|rollforward]` ·
+`/payouts [square|stripe|paypal] [YYYY-MM]` · `/cards [ramp|brex|mercury] [YYYY-MM]` · `/payroll [YYYY-MM]`
 
 ## Supported apps
 
-| App | Status | Through |
-|---|---|---|
-| QuickBooks Online | ✅ Supported | Official Intuit QuickBooks Labs MCP |
-| Square | ✅ Supported (read) | Official Square MCP |
-| BILL | ⏳ Planned — waiting for an official live-data MCP | BILL currently ships only an API-docs MCP (`https://developer.bill.com/mcp`) |
-| Xero | ⏳ Roadmap | — |
-| NetSuite | ⏳ Roadmap | — |
+| Group | App | Status | Through |
+|---|---|---|---|
+| Ledgers | QuickBooks Online | ✅ Live | Official Intuit QuickBooks Labs MCP |
+| Ledgers | Xero | ⚙️ Opt-in | Official Xero remote MCP ([setup](docs/optional-connectors.md#xero)) |
+| Payments | Square | ✅ Live (read) | Official Square MCP |
+| Payments | Stripe | ✅ Live (read) | Official Stripe MCP |
+| Payments | PayPal | ✅ Live (read) | Official PayPal MCP |
+| Spend & banking | Ramp | ✅ Live (read) | Official Ramp MCP |
+| Spend & banking | Brex | ✅ Live (read) | Official Brex MCP |
+| Spend & banking | Mercury | ✅ Live (read) | Official Mercury MCP |
+| Spend & banking | Plaid | ⚙️ Opt-in (diagnostics only) | Official Plaid Dashboard MCP |
+| Payroll | Gusto | ✅ Live (read) | Official Gusto MCP |
+| Payroll | Rippling | ⏳ Waiting on vendor | No official MCP published |
+| ERP | NetSuite | ⚙️ Opt-in | Oracle NetSuite AI Connector Service ([setup](docs/optional-connectors.md#netsuite-oracle-netsuite-ai-connector-service)) |
+| AP | BILL | ⏳ Waiting on vendor | Only an API-docs MCP today |
 
-Want another ledger? See [docs/adding-a-ledger.md](docs/adding-a-ledger.md).
+"Read" means the skills only read from that app; ledger writes happen in QuickBooks after approval.
+Adding an app: [docs/adding-a-ledger.md](docs/adding-a-ledger.md).
 
 ## How the portal fits
 

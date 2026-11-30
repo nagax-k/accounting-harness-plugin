@@ -5,6 +5,10 @@ description: Bring Square sales into QuickBooks Online the accountant's way — 
 
 # Square → QuickBooks
 
+> The shared method for all processors (clearing account, summary entries, payout matching, tie-out)
+> lives in **payment-processor-to-quickbooks**. Follow it; this skill adds the Square specifics below:
+> endpoint names, tips, gift cards and locations.
+
 Square is read through the **official Square MCP** (`square` server; the user signs in with OAuth).
 Square's MCP exposes its API generically: use its service-info tool to see the endpoints and its
 API-request tool to call them (e.g. Payments `ListPayments`, Refunds `ListPaymentRefunds`,

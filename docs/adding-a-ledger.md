@@ -1,10 +1,15 @@
-# Adding another accounting system
+# Adding an app (ledger, payments, spend, payroll)
 
 The harness is ledger-agnostic: the portal stores firms, companies, tasks, skills, AI brain, close runs
 and schedules; each accounting system plugs in through its **official MCP server** and a set of skills.
 QuickBooks Online is the first ledger; Square is the first add-on app.
 
 ## Principles
+
+The steps below are written for a ledger. For a payments, spend or payroll app, skip the ledger
+adapters: add the official server to `.mcp.json`, a provider key if companies link to it, and a skill
+that reads the app and proposes entries in the ledger (see `payment-processor-to-quickbooks`).
+
 
 1. **Official MCP servers only.** We do not ship scrapers or unofficial API wrappers. If a vendor has no
    official MCP for live data, the integration stays "planned" (see `skills/bill-ap`).

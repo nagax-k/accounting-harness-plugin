@@ -40,6 +40,10 @@ difference 0.00"). Items owned by a person (`owner: reviewer | client`) stay the
   missing statements → item `blocked` + a client task (`tasks_create {assignee_type: "client"}`).
 - Also check Undeposited Funds and any clearing accounts are zero or explained (`accounts_balances`
   with `group: "BalanceSheet"`).
+- Payment processors (Square, Stripe, PayPal): clear each processor clearing account with
+  **payment-processor-to-quickbooks**; the balance left must equal payouts in transit.
+- Corporate cards (Ramp, Brex, Mercury): code and reconcile them with **spend-cards-to-quickbooks**,
+  using the spend tool's statement; missing receipts become client tasks.
 
 ## Step 2 — AP and AR (`ap_ar`)
 
@@ -56,6 +60,8 @@ difference 0.00"). Items owned by a person (`owner: reviewer | client`) stay the
    post the reversal with `transactions_create` (JournalEntry, swapped debits/credits, memo
    "Reversal of …") after telling the user; otherwise propose it.
 2. Roll forward the schedules: **accounting-schedules** (prepaids, accruals, deferred revenue).
+   Book the period's payroll and accrue earned-but-unpaid payroll with **payroll-journal**
+   (Gusto or QuickBooks Payroll).
 3. Propose new accruals with `close_propose_entry {close_run_id, txn_date: <period end>, memo, reasoning,
    lines, auto_reverse_on: <first day of next period>}`. Reasoning in the first person with the source
    (recurring vendor with no bill yet, payroll days, contract, AI brain rule).

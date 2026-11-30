@@ -25,7 +25,7 @@ Set your portal API key (Portal → Settings → API keys) before starting Claud
 ```bash
 export ACCOUNTING_HARNESS_API_KEY="ah_live_..."
 # optional, for self-hosted or staging portals:
-export ACCOUNTING_HARNESS_URL="https://app.accountingharness.com"
+export ACCOUNTING_HARNESS_URL="https://accounting-harness-pjfd.onrender.com"
 ```
 
 The first QuickBooks or Square tool call opens the vendor's OAuth sign-in in your browser.

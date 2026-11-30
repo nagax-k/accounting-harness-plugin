@@ -1,9 +1,11 @@
-# Session handoff: Accounting Harness plugin
+# Session handoff: PartnerMemory plugin
 
-Date: 2026-11-30. Branch: `claude/accounting-harness-quickbooks-hhawa0` (the repo has no `main` yet).
+Date: 2026-11-30. Default branch: `main` (created from the previous Claude branch head, tagged `v0.1.0`).
+The Claude working branch still exists at the same commit.
 
-**The open-source accounting harness for Claude.** This repo is the public half (Apache-2.0):
-a Claude Code plugin marketplace with one plugin, `accounting-harness`. The hosted portal lives in
+**PartnerMemory — the open-source accounting harness for Claude.** This repo is the public half
+(Apache-2.0): a Claude Code plugin marketplace with one plugin, whose *identifier* is still
+`accounting-harness`. Display names and descriptions say PartnerMemory. The hosted portal lives in
 the private `nagax-k/accounting-harness` repo (see its `HANDOFF.md` for the full picture).
 
 ## Contents
@@ -19,12 +21,35 @@ the private `nagax-k/accounting-harness` repo (see its `HANDOFF.md` for the full
 - `docs/harness-mcp.md` (tool contract), `docs/optional-connectors.md` (Xero, NetSuite, Plaid;
   Rippling and BILL waiting on vendors), `docs/adding-a-ledger.md`.
 
+## Identifiers (do not change casually)
+
+Install is still:
+
+```
+/plugin marketplace add nagax-k/accounting-harness-plugin
+/plugin install accounting-harness@accounting-harness
+```
+
+GitHub repo names, marketplace plugin `name`, and env vars stay `accounting-harness` /
+`ACCOUNTING_HARNESS_URL` / `ACCOUNTING_HARNESS_API_KEY` so existing installs keep working.
+
+Recommended later rename (needs a coordinated release, not a silent rewrite):
+1. Keep the current identifiers working, or dual-publish `partnermemory@partnermemory`.
+2. Update portal install snippets (`app/app/settings/agents` and docs) in the same release.
+3. Bump the plugin version and mention the new id in the README.
+4. Only then consider renaming the GitHub repos. Do not break `/plugin marketplace add nagax-k/accounting-harness-plugin`.
+
+## Default portal URL
+
+The README default `ACCOUNTING_HARNESS_URL` is still `https://accounting-harness-pjfd.onrender.com`.
+Leave it there until `partnermemory.com` actually resolves and the portal is rebuilt with
+`NEXT_PUBLIC_SITE_URL=https://partnermemory.com`. Then update this default in the same change.
+
 ## Open items
 
-1. Push to `main` (needs the owner's OK) so `/plugin marketplace add nagax-k/accounting-harness-plugin`
-   installs from the default branch, then open a release.
-2. Check Stripe, Square, PayPal, Ramp, Brex, Mercury and Gusto tool names against the live servers;
+1. Check Stripe, Square, PayPal, Ramp, Brex, Mercury and Gusto tool names against the live servers;
    the payouts, spend-card and payroll skills describe them by API concept.
-3. Keep the skill list in sync with the portal's `lib/builtin-skills.ts` (the portal returns
+2. Keep the skill list in sync with the portal's `lib/builtin-skills.ts` (the portal returns
    `not_found` for skills it doesn't know).
-4. Update the default `ACCOUNTING_HARNESS_URL` when the portal gets a custom domain.
+3. After DNS for `partnermemory.com` is live: update the default `ACCOUNTING_HARNESS_URL` in this
+   README (see above).

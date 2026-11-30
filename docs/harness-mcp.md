@@ -1,6 +1,6 @@
 # Harness MCP — tool contract
 
-The Accounting Harness portal serves an MCP endpoint at `/api/mcp`
+The PartnerMemory portal serves an MCP endpoint at `/api/mcp`
 (JSON-RPC 2.0 over streamable HTTP, stateless). The plugin connects to it as the `accounting-harness` server.
 
 ## Authentication

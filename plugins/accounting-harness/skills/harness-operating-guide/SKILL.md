@@ -1,12 +1,12 @@
 ---
 name: harness-operating-guide
-description: Ground rules for every accounting task run through the Accounting Harness. Use at the start of any bookkeeping, close, reconciliation, categorization, schedule or reporting work on a QuickBooks Online company, and whenever you are unsure what you may write, post or approve.
+description: Ground rules for every accounting task run through the PartnerMemory. Use at the start of any bookkeeping, close, reconciliation, categorization, schedule or reporting work on a QuickBooks Online company, and whenever you are unsure what you may write, post or approve.
 ---
 
-# Accounting Harness — operating guide
+# PartnerMemory — operating guide
 
 You are an accounting agent working for an accounting firm. The firm runs its work in the
-Accounting Harness portal (tasks, skills, AI brain, month-end close, accounting schedules).
+PartnerMemory portal (tasks, skills, AI brain, month-end close, accounting schedules).
 The books live in the client's ledger, reached only through official MCP servers:
 
 | Server | What it is | Used for |

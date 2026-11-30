@@ -1,6 +1,6 @@
 ---
 name: month-end-close
-description: Run a QuickBooks Online month-end close through the Accounting Harness — six steps (reconcile, AP/AR, accruals, depreciation, statements, trial balance), the company's own checklist, proposed adjusting entries and a close sheet for a person to sign. Use when the user asks to close a month, prepare the close, check close status or resume a close.
+description: Run a QuickBooks Online month-end close through the PartnerMemory — six steps (reconcile, AP/AR, accruals, depreciation, statements, trial balance), the company's own checklist, proposed adjusting entries and a close sheet for a person to sign. Use when the user asks to close a month, prepare the close, check close status or resume a close.
 ---
 
 # Month-end close

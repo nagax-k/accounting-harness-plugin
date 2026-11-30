@@ -1,9 +1,9 @@
 ---
-description: Link a QuickBooks Online company (realm id) to a company in the Accounting Harness portal
+description: Link a QuickBooks Online company (realm id) to a company in the PartnerMemory portal
 argument-hint: "[company name]"
 ---
 
-Use the **link-company** skill to link a QuickBooks Online company to the Accounting Harness portal.
+Use the **link-company** skill to link a QuickBooks Online company to the PartnerMemory portal.
 
 Company: $ARGUMENTS
 If no company was named, open the QuickBooks company picker. Confirm the portal company, QuickBooks

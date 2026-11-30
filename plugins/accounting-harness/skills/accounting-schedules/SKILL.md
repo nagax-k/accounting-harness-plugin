@@ -1,6 +1,6 @@
 ---
 name: accounting-schedules
-description: Build and roll forward accounting schedules — prepaid expenses, accrued expenses, deferred revenue and fixed-asset depreciation — in the Accounting Harness, tie them to the QuickBooks balance sheet and propose the monthly journal entries. Use when the user mentions prepaids, amortization, accruals, deferred revenue, depreciation, a schedule, or during the accruals and depreciation steps of the close.
+description: Build and roll forward accounting schedules — prepaid expenses, accrued expenses, deferred revenue and fixed-asset depreciation — in the PartnerMemory, tie them to the QuickBooks balance sheet and propose the monthly journal entries. Use when the user mentions prepaids, amortization, accruals, deferred revenue, depreciation, a schedule, or during the accruals and depreciation steps of the close.
 ---
 
 # Accounting schedules

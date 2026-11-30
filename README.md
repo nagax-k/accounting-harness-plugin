@@ -1,4 +1,4 @@
-# Accounting Harness
+# PartnerMemory
 
 **The open-source accounting harness for Claude. Built for accounting firms.**
 
@@ -12,7 +12,7 @@ Portal and docs: https://accounting-harness-pjfd.onrender.com
 - **The books** stay in the ledger. QuickBooks Online is reached through the official
   **Intuit QuickBooks Labs MCP**; Square through the official **Square MCP**.
 - **The firm's way of working** — tasks, skills, AI brain, close checklists, schedules, roles — comes from the
-  Accounting Harness portal through the `accounting-harness` MCP server.
+  PartnerMemory portal through the `accounting-harness` MCP server.
 - **The playbooks** are the skills in this repo. Firms can override any skill per firm or per company in the portal.
 
 ## Install (Claude Code)
@@ -21,6 +21,11 @@ Portal and docs: https://accounting-harness-pjfd.onrender.com
 /plugin marketplace add nagax-k/accounting-harness-plugin
 /plugin install accounting-harness@accounting-harness
 ```
+
+The marketplace and plugin ids remain `accounting-harness@accounting-harness` so existing installs
+keep working. Display names say PartnerMemory. The default portal URL below stays on the current
+Render host until `partnermemory.com` is live.
+
 
 Set your portal API key (Portal → Settings → API keys) before starting Claude Code:
 

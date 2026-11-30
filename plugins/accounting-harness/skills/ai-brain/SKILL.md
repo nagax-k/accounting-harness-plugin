@@ -1,6 +1,6 @@
 ---
 name: ai-brain
-description: How to read and write the company's AI brain (durable accounting knowledge) in the Accounting Harness — company context, procedures, policies, vendor and customer rules, capitalisation and notes. Use before any categorization or judgment call, when the user corrects you, states a rule or preference, or asks what the agent knows about a client.
+description: How to read and write the company's AI brain (durable accounting knowledge) in the PartnerMemory — company context, procedures, policies, vendor and customer rules, capitalisation and notes. Use before any categorization or judgment call, when the user corrects you, states a rule or preference, or asks what the agent knows about a client.
 ---
 
 # AI brain

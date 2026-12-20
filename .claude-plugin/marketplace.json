@@ -1,17 +1,17 @@
 {
   "name": "accounting-harness",
   "owner": {
-    "name": "PartnerMemory"
+    "name": "CPA Brain"
   },
   "metadata": {
-    "description": "PartnerMemory \u2014 the open-source accounting harness for Claude. Skills on official accounting MCP servers (Intuit QuickBooks Labs, Square).",
+    "description": "CPA Brain by DeepLedger — the living company brain for CPA firms. Skills on official accounting MCP servers (Intuit QuickBooks Labs, Square).",
     "version": "0.1.0"
   },
   "plugins": [
     {
       "name": "accounting-harness",
       "source": "./plugins/accounting-harness",
-      "description": "Month-end close, bank feed categorization, reconciliation, accounting schedules, AR/AP review and flux analysis for QuickBooks Online via the official Intuit QuickBooks Labs MCP, with firm tasks, skills and an AI brain from the PartnerMemory portal.",
+      "description": "Month-end close, bank feed categorization, reconciliation, accounting schedules, AR/AP review and flux analysis for QuickBooks Online via the official Intuit QuickBooks Labs MCP, with firm tasks, skills and an AI brain from the CPA Brain portal.",
       "version": "0.1.0",
       "category": "productivity",
       "keywords": [
@@ -22,6 +22,8 @@
         "reconciliation",
         "square",
         "mcp",
+        "cpa-brain",
+        "cpabrain",
         "partnermemory",
         "accounting-harness"
       ]

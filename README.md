@@ -1,18 +1,20 @@
-# PartnerMemory
+# CPA Brain
 
-**The open-source accounting harness for Claude. Built for accounting firms.**
+**CPA Brain by DeepLedger — the living company brain for CPA firms.**
 
 This Claude plugin turns Claude into a careful staff accountant for your firm: month-end close,
 bank-feed categorization, reconciliations, accounting schedules, payouts, card coding, payroll
 journals, AR/AP review and flux analysis. It works on each client's real books through the vendors'
 own MCP servers, and a person approves every entry that matters.
 
-Portal and docs: https://accounting-harness-pjfd.onrender.com
+Portal and docs: https://cpabrain.ai
+
+CPA Brain is software by DeepLedger Inc., not a CPA firm.
 
 - **The books** stay in the ledger. QuickBooks Online is reached through the official
   **Intuit QuickBooks Labs MCP**; Square through the official **Square MCP**.
 - **The firm's way of working** — tasks, skills, AI brain, close checklists, schedules, roles — comes from the
-  PartnerMemory portal through the `accounting-harness` MCP server.
+  CPA Brain portal through the `accounting-harness` MCP server (remote endpoint `https://cpabrain.ai/api/mcp`).
 - **The playbooks** are the skills in this repo. Firms can override any skill per firm or per company in the portal.
 
 ## Install (Claude Code)
@@ -22,17 +24,17 @@ Portal and docs: https://accounting-harness-pjfd.onrender.com
 /plugin install accounting-harness@accounting-harness
 ```
 
-The marketplace and plugin ids remain `accounting-harness@accounting-harness` so existing installs
-keep working. Display names say PartnerMemory. The default portal URL below stays on the current
-Render host until `partnermemory.com` is live.
-
+The marketplace and plugin ids remain `accounting-harness@accounting-harness`, and the env vars remain
+`ACCOUNTING_HARNESS_URL` / `ACCOUNTING_HARNESS_API_KEY`, so existing installs keep working. Display
+names now say CPA Brain (formerly PartnerMemory). The portal MCP server defaults to
+`https://cpabrain.ai/api/mcp`.
 
 Set your portal API key (Portal → Settings → API keys) before starting Claude Code:
 
 ```bash
 export ACCOUNTING_HARNESS_API_KEY="ah_live_..."
 # optional, for self-hosted or staging portals:
-export ACCOUNTING_HARNESS_URL="https://accounting-harness-pjfd.onrender.com"
+export ACCOUNTING_HARNESS_URL="https://cpabrain.ai"
 ```
 
 The first QuickBooks or Square tool call opens the vendor's OAuth sign-in in your browser.
@@ -43,7 +45,7 @@ No QuickBooks or Square credentials are stored by this plugin.
 | Server | URL | Auth |
 |---|---|---|
 | `quickbooks-labs` — official Intuit QuickBooks Labs MCP | `https://mcp-nttf.quickbooks.intuit.com/mcp` | Intuit OAuth |
-| `accounting-harness` — firm portal | `$ACCOUNTING_HARNESS_URL/api/mcp` | Bearer API key |
+| `accounting-harness` — CPA Brain portal | `$ACCOUNTING_HARNESS_URL/api/mcp` (default `https://cpabrain.ai/api/mcp`) | Bearer API key |
 | `square` — official Square MCP | `https://mcp.squareup.com/mcp` | Square OAuth |
 | `stripe` — official Stripe MCP | `https://mcp.stripe.com` | Stripe OAuth |
 | `paypal` — official PayPal MCP | `https://mcp.paypal.com/http` | PayPal login |

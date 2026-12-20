@@ -6,7 +6,7 @@
     },
     "accounting-harness": {
       "type": "http",
-      "url": "${ACCOUNTING_HARNESS_URL:-https://accounting-harness-pjfd.onrender.com}/api/mcp",
+      "url": "${ACCOUNTING_HARNESS_URL:-https://cpabrain.ai}/api/mcp",
       "headers": {
         "Authorization": "Bearer ${ACCOUNTING_HARNESS_API_KEY}"
       }

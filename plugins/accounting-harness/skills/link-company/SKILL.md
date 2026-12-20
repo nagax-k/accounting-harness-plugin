@@ -1,6 +1,6 @@
 ---
 name: link-company
-description: Link a QuickBooks Online company (realm id) — and optionally a Square seller account — to a company in the PartnerMemory portal. Use when company_resolve returns not_linked, when a firm onboards a new client, or when the user says "link", "connect" or "map" a QuickBooks company to the portal.
+description: Link a QuickBooks Online company (realm id) — and optionally a Square seller account — to a company in the CPA Brain portal. Use when company_resolve returns not_linked, when a firm onboards a new client, or when the user says "link", "connect" or "map" a QuickBooks company to the portal.
 ---
 
 # Link a company

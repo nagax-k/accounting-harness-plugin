@@ -1,6 +1,7 @@
 # Harness MCP — tool contract
 
-The PartnerMemory portal serves an MCP endpoint at `/api/mcp`
+The CPA Brain portal (https://cpabrain.ai) serves an MCP endpoint at `/api/mcp`
+(hosted: `https://cpabrain.ai/api/mcp`)
 (JSON-RPC 2.0 over streamable HTTP, stateless). The plugin connects to it as the `accounting-harness` server.
 
 ## Authentication

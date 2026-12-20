@@ -1,9 +1,9 @@
 ---
-description: Link a QuickBooks Online company (realm id) to a company in the PartnerMemory portal
+description: Link a QuickBooks Online company (realm id) to a company in the CPA Brain portal
 argument-hint: "[company name]"
 ---
 
-Use the **link-company** skill to link a QuickBooks Online company to the PartnerMemory portal.
+Use the **link-company** skill to link a QuickBooks Online company to the CPA Brain portal.
 
 Company: $ARGUMENTS
 If no company was named, open the QuickBooks company picker. Confirm the portal company, QuickBooks

@@ -1,4 +1,6 @@
 # CPA Brain
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nagax-k-accounting-harness-plugin-0d9ee8c3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nagax-k-accounting-harness-plugin-0d9ee8c3)
+
 
 **CPA Brain by DeepLedger — the living company brain for CPA firms.**
 
